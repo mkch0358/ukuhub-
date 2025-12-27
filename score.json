@@ -1,0 +1,26 @@
+{
+  "id": "",
+  "title": "",
+  "author": "mkch0358",
+  "bpm": 120,
+  "tracks": [
+    {
+      "name": "Uke",
+      "measures": [
+        {
+          "notes": [
+            {
+              "string": 3,
+              "fret": 0,
+              "duration": "q"
+            }
+          ],
+          "timeSignature": 4
+        }
+      ],
+      "instrument": "ukulele"
+    }
+  ],
+  "createdAt": "2025-12-27T17:25:05.227Z",
+  "updatedAt": "2025-12-27T17:25:05.227Z"
+}
